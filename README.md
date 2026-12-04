@@ -1,18 +1,18 @@
 <!-- IP.NodeCloak fork overview, local development and attribution. -->
 # Check.xwx.me · NodeCloak-edgeone
 
-在 EdgeOne 控制台的操作（Pages/Makers → 新建项目）：
-
-选 导入 Git 仓库，授权 GitHub，选 name/ipnodecloak-edgeone
-分支 main，项目名称填 checks——生成的域名就是 checks.edgeone.dev（项目名即域名前缀，改名就得删项目重来）
-加速区域选 Global (MLC excluded)，也就是 .edgeone.dev 这套
-构建配置它会自动读 edgeone.json
-点部署，等构建完成
+# 在 EdgeOne 控制台的操作
+- Pages/Makers → 新建项目
+- 选 导入 Git 仓库，授权 GitHub，选 name/ipnodecloak-edgeone
+- 分支 main，项目名称填 checks——生成的域名就是 checks.edgeone.dev（项目名即域名前缀，改名就得删项目重来）
+- 加速区域选 Global (MLC excluded)，也就是 .edgeone.dev 这套
+- 构建配置它会自动读 edgeone.json
+- 点部署，等构建完成
 
 
 [Check.xwx.me](https://check.xwx.me) · [GitHub](https://github.com/nodecloak/ipnodecloak)
 
-IP.NodeCloak 是 NodeCloak 的 IP 与网络诊断工具，基于 [Jason Ng / MyIP](https://github.com/jason5ng32/MyIP) 的 MIT 开源项目构建，界面采用 IP.NodeCloak 视觉设计。
+Check.xwx.me 是 NodeCloak 的 IP 与网络诊断工具，基于 [Jason Ng / MyIP](https://github.com/jason5ng32/MyIP) 的 MIT 开源项目构建，界面采用 IP.NodeCloak 视觉设计。
 
 - 多来源公网 IPv4 / IPv6、位置与网络信息对照。
 - 完整 IP 测评报告：本站透明评分、六种使用场景、AI 地区政策、黑名单与被动服务证据；支持链接分享和 JSON / TXT 下载。
