@@ -59,3 +59,19 @@ deploy/edgeone/rebuild.sh
 10. The referer gate (`ALLOWED_DOMAINS`) is checked against the deployed domain,
     which is only known after the first deploy. `edge-entry.mjs` fills the list
     from the `eo-pages-host` / `x-forwarded-host` / `host` headers at runtime.
+
+## Deploying from this repository (Git integration)
+
+A plain "connect the repository" deploy works without any local step, because
+the two inputs the platform needs are committed:
+
+- `edgeone.json` at the repository root (`outputDirectory: dist`,
+  `installCommand`/`buildCommand` running the project's own pnpm scripts,
+  `nodeVersion: 20`, the SPA rewrites);
+- `cloud-functions/api/[[default]].js` — the bundled function. It is a **build
+  artifact**: regenerate and commit it whenever `backend-server.js`, `api/` or
+  `common/` change (step 1 of `rebuild.sh` does exactly that, it just also
+  deploys).
+
+Everything else the platform does itself: `pnpm build` produces `dist/`, then the
+trees under `cloud-functions/` are compiled and routed.
