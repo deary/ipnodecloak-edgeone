@@ -221,14 +221,14 @@
     "AskIPilot": "询问 IPilot",
     "OpenDocs": "打开文档",
     "DocsGreetingTitle": "有什么可以帮你？",
-    "DocsGreetingSubtitle": "关于 IP.NodeCloak 的工具、测试结果或自部署，都可以问我。",
+    "DocsGreetingSubtitle": "关于 CHECK 的工具、测试结果或自部署，都可以问我。",
     "DocsQuestions": [
       "我的 VPN 泄露真实 IP 了吗？",
       "为什么我的 IP 归属地不对？",
       "对比我的 WebRTC 测试和 DNS 泄露测试结果并给出建议",
       "MTR 结果怎么看？",
-      "怎么部署一个自己的 IP.NodeCloak？",
-      "我想资助 IP.NodeCloak 项目"
+      "怎么部署一个自己的 CHECK？",
+      "我想资助 CHECK 项目"
     ],
     "pulse": {
       "title": "地球在线",
@@ -1316,8 +1316,8 @@
     "CopiedTitle": "已复制",
     "CopiedMessage": "报告已复制，可直接粘贴给任意 AI 助手。",
     "ai": {
-      "Heading": "IP.NodeCloak 网络诊断报告",
-      "Intro": "本报告由 IP.NodeCloak（{origin}）于 {time} 生成，数据来自在用户浏览器中运行的网络测试。字段名为稳定的 schema 标识符；所有延迟数值单位为毫秒。",
+      "Heading": "CHECK 网络诊断报告",
+      "Intro": "本报告由 CHECK（{origin}）于 {time} 生成，数据来自在用户浏览器中运行的网络测试。字段名为稳定的 schema 标识符；所有延迟数值单位为毫秒。",
       "Masked": "注意：出于隐私考虑，报告中的 IP 地址已遮盖尾段（IPv4 末段、IPv6 接口位，以 \"x\" 表示）。",
       "Instruction": "请基于以上数据分析该网络的健康状况，指出异常项（DNS 泄露、WebRTC 暴露、代理/VPN 特征、丢包、高延迟、路由问题等），并给出具体的排查建议。",
       "Sections": {
@@ -1856,7 +1856,7 @@
     "AsnProfile": "打开 ASN 档案查询面板"
   },
   "page": {
-    "title": "IP.NodeCloak — IP 与网络检测工具箱",
+    "title": "CHECK — IP 与网络检测工具箱",
     "description": "好用和开源的全能 IP 工具箱。轻松查看你的 IP 地址和信息、检查 IP 泄露、DNS 与 WebRTC 泄露检查、查看 IP 质量分数、浏览器指纹检查。还有网速测试、全球延迟测试、MTR 测试、Whois 查询等。",
     "keywords": "我的IP,IP工具,IP查询,IP泄露检测,DNS泄露检测,IP质量检测,WebRTC泄露检测,浏览器指纹检测,网速测试,全球延迟测试,MTR测试,DNS查询,Whois搜索",
     "footerLink": "https://github.com/nodecloak/ipnodecloak",
@@ -1883,7 +1883,7 @@
     ],
     "contactTitle": "联系我们",
     "contact": [
-      "如果你在使用 IPCheck.ing 或者部署 IP.NodeCloak 项目的时候，遇到问题，可以先前往「帮助中心」寻找答案。如果找不到答案，而你无法解决，可以在 Github 上给我们提 issue 或通过邮件和我们联系。",
+      "如果你在使用 IPCheck.ing 或者部署 CHECK 项目的时候，遇到问题，可以先前往「帮助中心」寻找答案。如果找不到答案，而你无法解决，可以在 Github 上给我们提 issue 或通过邮件和我们联系。",
       "当然了，如果你遇到了一个 bug，而你又喜欢编程（或者使用 AI 编程），非常欢迎你将你的优化方案直接提交 PR 给我们。",
       "我们的邮箱： i[AT]ipcheck.ing。"
     ],
@@ -1909,7 +1909,7 @@
   },
   "pwa": {
     "appDescription": "一站式 IP 工具箱",
-    "installDescription": "这已经是你第 {count} 次使用 IP.NodeCloak 了，把它安装为应用，可以获得更好的使用体验，打开也更方便。"
+    "installDescription": "这已经是你第 {count} 次使用 CHECK 了，把它安装为应用，可以获得更好的使用体验，打开也更方便。"
   },
   "ipnodecloak": {
     "live": "实时 · 你的公网地址",

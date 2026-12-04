@@ -173,7 +173,7 @@ const onCopyForAI = async () => {
     }
 };
 
-useDocumentMeta(() => ({ title: `${t('report.Title')} · IP.NodeCloak` }));
+useDocumentMeta(() => ({ title: `${t('report.Title')} · CHECK` }));
 
 // Shared reports must not be indexed; the tag is page-scoped, so drop it on
 // SPA-navigation away.

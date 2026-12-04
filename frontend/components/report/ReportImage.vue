@@ -2,7 +2,7 @@
 <template>
   <article class="report-image">
     <header class="report-image-heading">
-      <span class="report-image-brand">IP.NodeCloak</span>
+      <span class="report-image-brand">CHECK</span>
       <h1>{{ t('report.Title') }}</h1>
       <p>{{ report.origin }} · {{ isoToDateTime(report.generatedAt, locale) }}</p>
       <p v-if="masked">{{ t('report.MaskTail') }}</p>

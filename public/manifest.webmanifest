@@ -1,6 +1,6 @@
 {
-  "name": "IP.NodeCloak · IP & network toolbox",
-  "short_name": "IP.NodeCloak",
+  "name": "CHECK · IP & network toolbox",
+  "short_name": "CHECK",
   "description": "All in one IP Toolbox",
   "id": "com.nodecloak.ipnodecloak",
   "start_url": "/",

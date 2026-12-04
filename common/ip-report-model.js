@@ -138,7 +138,7 @@ export const buildIPReport=(ip,sources,now=Date.now())=>{
 
 // Plain text contains the same bounded public observations as the JSON export.
 export const reportToText=report=>[
-  `IP.NodeCloak IP assessment\n${report.ip}\n${report.generatedAt}\nModel: ${report.model}`,
+  `CHECK IP assessment\n${report.ip}\n${report.generatedAt}\nModel: ${report.model}`,
   `Risk: ${report.risk.score??'unavailable'} /100 (higher means more observed risk signals)\nScore basis: ${report.risk.scoreKind}\nRisk range: ${report.risk.range.min}-${report.risk.range.max} /100\nCoverage: ${report.risk.coverage.checked}/${report.risk.coverage.total}`,
   `Profile\n${JSON.stringify(report.profile,null,2)}`,
   'Origin reference: ASN registration country compared with IP geolocation country (IP-API, then proxycheck fallback). This does not verify physical routing or exclusive use.',

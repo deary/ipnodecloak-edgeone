@@ -1,7 +1,7 @@
 <!-- Same-IP report: transparent first-party rules, distinct regional policy, source provenance and local exports. -->
 <template>
   <div ref="reportRoot" class="ip-report">
-    <header v-if="report" class="ipr-image-heading"><strong>IP.NodeCloak</strong><h1>{{ t('ipReport.Title') }}</h1><p>{{ date(report.generatedAt) }} · {{ report.model }}</p></header>
+    <header v-if="report" class="ipr-image-heading"><strong>CHECK</strong><h1>{{ t('ipReport.Title') }}</h1><p>{{ date(report.generatedAt) }} · {{ report.model }}</p></header>
     <p class="ipr-intro">{{ t('ipReport.note') }}</p>
     <form class="ipr-query" data-screenshot-exclude @submit.prevent="submit">
       <label class="sr-only" for="ipReportQuery">{{ t('ipReport.query') }}</label>
