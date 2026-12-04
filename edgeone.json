@@ -1,8 +1,8 @@
 {
   "$schema": "https://cdnstatic.tencentcs.com/edgeone/pages/docs/edgeone.schema.json",
   "outputDirectory": "dist",
-  "installCommand": "npm i -g pnpm@12.4.2 && pnpm install --frozen-lockfile",
-  "buildCommand": "pnpm build",
+   "installCommand": "npx --yes pnpm@12.4.2 install --frozen-lockfile",
+   "buildCommand": "npx --yes pnpm@12.4.2 run build"
   "nodeVersion": "22.17.1",
   "cloudFunctions": {
     "maxDuration": 30
