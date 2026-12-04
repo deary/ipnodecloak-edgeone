@@ -75,3 +75,10 @@ the two inputs the platform needs are committed:
 
 Everything else the platform does itself: `pnpm build` produces `dist/`, then the
 trees under `cloud-functions/` are compiled and routed.
+
+## Local changes vs upstream
+
+`frontend/composables/use-info-mask.js` — `showMaskButton` starts `true` instead
+of waiting for `store.allHasLoaded`. Upstream only reveals the info-mask button
+after every homepage test settles, which never happens on a self-hosted backend
+without the IPCheck.ing / Cloudflare keys. The mask itself is CSS-only.

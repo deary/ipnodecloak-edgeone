@@ -3,7 +3,7 @@
   "outputDirectory": "dist",
   "installCommand": "npm i -g pnpm@12.4.2 && pnpm install --frozen-lockfile",
   "buildCommand": "pnpm build",
-  "nodeVersion": "22",
+  "nodeVersion": "22.17.1",
   "cloudFunctions": {
     "maxDuration": 30
   },

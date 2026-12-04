@@ -50,7 +50,12 @@ const syncMaskAttribute = (level) => {
 export function useInfoMask({ store, t }) {
     const infoMaskLevel = ref(0);
     const isInfosLoaded = ref(false);
-    const showMaskButton = ref(false);
+    // Deployment tweak (not upstream): the button used to stay hidden until every
+    // homepage test finished (`store.allHasLoaded`). A self-hosted backend without
+    // the IPCheck.ing / Cloudflare keys never settles the IP cards, so the control
+    // never appeared at all. Masking is pure CSS on already-rendered values, so
+    // showing it from the start is safe.
+    const showMaskButton = ref(true);
 
     const toggleInfoMask = () => {
         trackEvent('SideButtons', 'ToggleClick', 'InfoMask');
