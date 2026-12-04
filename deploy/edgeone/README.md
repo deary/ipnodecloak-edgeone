@@ -35,7 +35,7 @@ deploy/edgeone/rebuild.sh
 
 ## Platform gotchas learned the hard way
 
-1. `edgeone.json` must set `"nodeVersion": "20"`. Leave it out and every
+1. `edgeone.json` must set `"nodeVersion": "22.17.1"`. Leave it out and every
    invocation fails with `502 CLOUD_FUNCTION_INVOCATION_FAILED`.
 2. `cloudFunctions.maxDuration` goes at the top level; the nested
    `cloudFunctions.nodejs.maxDuration` form is deprecated.
