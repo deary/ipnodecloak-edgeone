@@ -1,5 +1,14 @@
 <!-- IP.NodeCloak fork overview, local development and attribution. -->
-# Check.xwx.me · NodeCloak
+# Check.xwx.me · NodeCloak-edgeone
+
+在 EdgeOne 控制台的操作（Pages/Makers → 新建项目）：
+
+选 导入 Git 仓库，授权 GitHub，选 name/ipnodecloak-edgeone
+分支 main，项目名称填 checks——生成的域名就是 checks.edgeone.dev（项目名即域名前缀，改名就得删项目重来）
+加速区域选 Global (MLC excluded)，也就是 .edgeone.dev 这套
+构建配置它会自动读 edgeone.json
+点部署，等构建完成
+
 
 [Check.xwx.me](https://check.xwx.me) · [GitHub](https://github.com/nodecloak/ipnodecloak)
 
