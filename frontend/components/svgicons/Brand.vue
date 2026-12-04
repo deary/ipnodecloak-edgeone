@@ -1,0 +1,2 @@
+<!-- IPNodeCloak orbit mark shared by tool and privacy page headers. -->
+<template><svg width="28" height="28" viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M41.86 17.5 A19 19 0 1 1 30.5 6.14" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/><circle cx="37.43" cy="10.57" r="4.6" fill="var(--hl-signal)"/><circle cx="24" cy="24" r="7" fill="currentColor"/></svg></template>

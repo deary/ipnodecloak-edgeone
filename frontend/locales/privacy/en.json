@@ -1,0 +1,118 @@
+{
+  "privacy": {
+    "Title": "Privacy Policy",
+    "UpdatedLabel": "Last updated",
+    "Intro": "IP.NodeCloak is a free, open-source IP toolbox. We built it to help you see what your network and browser reveal about you, so respecting your own privacy matters to us. This page explains what happens to your data when you use the site.",
+    "sections": {
+      "tools": {
+        "title": "How the tools work",
+        "paragraphs": [
+          "Most tool results are computed in your browser or looked up live. Public IP metadata responses may be cached temporarily on our server to reduce repeated provider requests. Diagnostic reports are shared only when you explicitly create a shareable link.",
+          "IP lookups send the queried IP to RIPEstat, IPWhois, IP-API and other configured location providers under their own privacy policies. The NodeCloak risk index is calculated by our own disclosed rules. Public Tor and high-risk-network snapshots are downloaded and matched locally, without sending the queried IP to those snapshot providers. Classification queries send the IP to IP-API for explicit proxy/hosting flags and may be cached for five minutes; network metadata may be cached for six hours. Bounded public-response caches contain no other browser diagnostics.",
+          "Opening an IP assessment report, or requesting its homepage risk index, sends the queried IP to proxycheck.io, Shodan InternetDB, the relevant regional registry (RDAP), PTR resolvers and configured DNS blocklist operators, in addition to the network/location providers above. AbuseIPDB receives it only when configured. Cloudflare Radar receives the ASN, not a per-IP traffic query. Public report responses are cached in bounded server memory for up to five minutes (underlying network metadata up to six hours); report exports are generated locally. Report URLs contain the full queried IP and re-run the assessment for anyone you share them with. API credentials remain on the server."
+        ]
+      },
+      "pulse": {
+        "title": "Earth Online",
+        "paragraphs": [
+          "When you visit the site, we count one anonymous visit tick together with your country or region, derived from your IP address at our edge network. The IP itself is only used transiently, the full address is never stored.",
+          "If you choose to share a preset status, we record the status id, your country or region and the masked IP prefix, and the data is deleted automatically within a few days. Statuses come from a fixed list — there is no free-text input."
+        ]
+      },
+      "sharedReports": {
+        "title": "Shared diagnostic reports",
+        "paragraphs": [
+          "You can bundle your test results into a diagnostic report and share it. Creating a share link is always an explicit action — nothing is uploaded automatically. You choose which test sections to include and can mask the tails of IP addresses before the link is created.",
+          "When you create a link, the selected results are stored on our server infrastructure (Cloudflare Workers KV) so the people you share the link with can open it. The report is deleted automatically after the retention period you picked (1, 3 or 7 days). Links use unguessable random ids, we keep no directory of existing reports, and anyone who has the link can view the report until it expires.",
+          "Copying a report for an AI assistant or downloading it as JSON happens entirely in your browser and stores nothing on our servers."
+        ]
+      },
+      "personaCheck": {
+        "title": "In-depth Persona Check",
+        "paragraphs": [
+          "In-depth Persona Check sends your data to our scoring service, which grades it against the country you picked and returns the graded report to you. Neither what you send nor the report you get back is stored — unless you explicitly bundle the result into a shareable report link, and even then only the grade and each check's verdict travel into it, never the values behind them.",
+          "What travels with a run:"
+        ],
+        "bullets": [
+          "Your time zone and language settings, and the way your browser formats one fixed sample date and number.",
+          "Which writing systems your installed fonts and speech-synthesis voices cover, plus your keyboard layout — the same findings the report shows you. Reading them makes your browser marginally more identifiable in general, which is inherent in measuring them.",
+          "The results already on the page from the IP lookup, WebRTC and DNS tests.",
+          "Only if you provide them: your position, rounded to about a kilometre before it leaves your device and used only to derive a country; and the first 6-8 digits of a payment card. Those digits identify the issuing bank, never your account, and cannot pay for anything — they are checked against a third-party card-issuer database."
+        ]
+      },
+      "docsAssistant": {
+        "title": "Documentation assistant",
+        "paragraphs": [
+          "The documentation assistant answers questions from our documentation site. It only starts when you use it: the assistant is loaded on demand, and the question you type is sent to GitBook, which hosts our documentation and provides the assistant, to generate an answer.",
+          "The assistant can also read the test results currently on your page — your IP addresses with their location and network, and the results of any tests you have run. This never happens silently: the assistant must ask, and you approve it with the confirmation button shown in the chat. Declining still lets it answer from the documentation.",
+          "The conversation runs between your browser and GitBook; it does not pass through our servers, and we do not store it. GitBook's own privacy terms apply to the messages you send."
+        ]
+      },
+      "analytics": {
+        "title": "What we collect through analytics",
+        "paragraphs": [
+          "We use Google Analytics to understand how the site is used. Through it, the following is collected:"
+        ],
+        "bullets": [
+          "An approximate location derived from your IP address (country / region / city). Google does not share your full IP address with us.",
+          "Your browser language (for example en or zh).",
+          "Standard analytics data: pages visited, device and browser type, the referring site, and a randomly generated visitor ID stored in a cookie."
+        ]
+      },
+      "account": {
+        "title": "What we collect when you sign in",
+        "paragraphs": [
+          "Signing in is optional — you can use most of the tools on the site without an account. Signing in is not a way for us to charge you, now or later; it is what we need to keep the service from being abused. We use Google Firebase Authentication to manage your login and to sync your achievements. When you are signed in, the following is collected:"
+        ],
+        "bullets": [
+          "Your sign-in email, used to identify your account so we can provide the features that require logging in.",
+          "Your usage count of advanced features, used to detect malicious abuse.",
+          "At the end of each accounting period, the abuse-analysis logs for each signed-in user, if any, are cleared automatically; only the total usage counts are kept."
+        ]
+      },
+      "telemetry": {
+        "title": "Error & performance telemetry",
+        "paragraphs": [
+          "This deployment uses Sentry, an error-monitoring service, so we can find out when the site breaks and fix it. Telemetry is sent to Sentry through our own server relay and is not shared with anyone else. It includes:"
+        ],
+        "bullets": [
+          "Technical error reports: what went wrong in the code, on which page, and your browser and operating system type.",
+          "Performance timings, such as how fast pages load.",
+          "When an error occurs, a replay of the moments leading up to it, so we can reproduce the problem.",
+          "Your IP address, attached to error reports as they pass through our relay. Network-related problems often cannot be diagnosed without it, and it lets us estimate how many visitors an error affects. It is never shared and is deleted together with the rest of the telemetry.",
+          "All telemetry data is deleted automatically after 30 days of retention."
+        ]
+      },
+      "why": {
+        "title": "Why we collect it",
+        "analytics": "We use the analytics data to understand how the site is used and to improve the user experience. This data is not used to personally identify you, and we never sell it.",
+        "account": "Your account data (email and advanced-feature usage count) is used only to identify your account, to provide the features that require signing in. We do not use it for advertising and never sell it.",
+        "telemetry": "Error and performance telemetry is used solely to find and fix defects. It is never used for advertising or to track you across sites, and it is deleted automatically after a short retention period."
+      },
+      "cookies": {
+        "title": "Cookies & local storage",
+        "analytics": "Google Analytics stores a cookie to recognise returning visitors.",
+        "local": "Your own settings (theme, language, tool preferences) are kept in your browser's local storage and never leave your device."
+      },
+      "eu": {
+        "title": "If you are in the EU/EEA or UK",
+        "paragraphs": [
+          "We currently do not show a cookie consent banner. If you would rather not be measured by analytics, you can opt out at any time using the methods below — blocking the analytics cookie does not affect any tool on the site.",
+          "To opt out: use a content blocker (such as uBlock Origin) or Google's official opt-out browser add-on, block third-party cookies, or clear this site's cookies. Self-hosted copies of IP.NodeCloak only run analytics if their operator configures it."
+        ]
+      },
+      "retention": {
+        "title": "Data retention",
+        "paragraphs": [
+          "Analytics data is kept according to Google Analytics' retention settings (up to 14 months) and is then deleted automatically. Account data is kept while your account exists."
+        ]
+      },
+      "infrastructure": {
+        "title": "Infrastructure & external services",
+        "paragraphs": [
+          "IP.NodeCloak is operated by NodeCloak and delivered through Cloudflare. Cloudflare processes request metadata, including your IP address, to serve and protect this site under its own privacy policy. Tests contact external IP, DNS, STUN, connectivity and speed-test providers; those services can observe the requests sent to them. Your browser performs a speed test only when you start it."
+        ]
+      }
+    }
+  }
+}
