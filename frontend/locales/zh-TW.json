@@ -1957,7 +1957,7 @@
     "pauseSpeed": "暫停測速",
     "resumeSpeed": "繼續測速",
     "startSpeed": "開始測速",
-    "footerNote": "IP 歷史紀錄儲存在目前瀏覽器中。",
+    "footerNote": "基於 EdgeOne & 邊緣函式部署",
     "maxmindAttribution": "本產品包含由 {provider} 建立的 GeoLite 資料。",
     "poweredBy": "開源致謝",
     "webrtcNote": "查看 WebRTC 向網站提供的網路位址。",
