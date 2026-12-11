@@ -1957,7 +1957,7 @@
     "pauseSpeed": "Приостановить тест",
     "resumeSpeed": "Продолжить тест",
     "startSpeed": "Проверить скорость",
-    "footerNote": "История IP хранится в этом браузере.",
+    "footerNote": "Развёрнуто на EdgeOne и Edge Functions",
     "maxmindAttribution": "Этот продукт включает данные GeoLite, созданные {provider}.",
     "poweredBy": "Благодарности open source",
     "webrtcNote": "Посмотрите, какие сетевые адреса WebRTC раскрывает сайтам.",
