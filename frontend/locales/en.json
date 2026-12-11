@@ -1957,7 +1957,7 @@
     "pauseSpeed": "Pause speed test",
     "resumeSpeed": "Resume speed test",
     "startSpeed": "Start speed test",
-    "footerNote": "Your IP history is stored in this browser.",
+    "footerNote": "Deployed on EdgeOne & Edge Functions",
     "maxmindAttribution": "This product includes GeoLite data created by {provider}.",
     "poweredBy": "Open-source credits",
     "webrtcNote": "See which network addresses WebRTC reveals to websites.",
