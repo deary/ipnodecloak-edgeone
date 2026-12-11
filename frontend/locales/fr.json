@@ -1957,7 +1957,7 @@
     "pauseSpeed": "Mettre en pause",
     "resumeSpeed": "Reprendre le test",
     "startSpeed": "Tester le débit",
-    "footerNote": "Votre historique IP est conservé dans ce navigateur.",
+    "footerNote": "Déployé sur EdgeOne et Edge Functions",
     "maxmindAttribution": "Ce produit inclut les données GeoLite créées par {provider}.",
     "poweredBy": "Crédits open source",
     "webrtcNote": "Découvrez les adresses réseau révélées aux sites par WebRTC.",
